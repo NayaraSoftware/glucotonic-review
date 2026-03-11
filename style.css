@@ -1,0 +1,47 @@
+body{
+font-family: Arial, sans-serif;
+background:#f4f4f4;
+margin:0;
+}
+
+.container{
+max-width:800px;
+margin:auto;
+background:white;
+padding:30px;
+}
+
+h1{
+text-align:center;
+}
+
+img{
+max-width:320px;
+display:block;
+margin:20px auto;
+}
+
+ul{
+margin-top:20px;
+}
+
+button{
+background:#28a745;
+color:white;
+padding:15px 25px;
+border:none;
+font-size:18px;
+display:block;
+margin:30px auto;
+cursor:pointer;
+border-radius:6px;
+}
+
+button:hover{
+background:#1f8c38;
+}
+
+footer{
+margin-top:40px;
+font-size:14px;
+}
